@@ -1,0 +1,5 @@
+print("A")
+print("b")
+print("C", end="")
+print("C", end="")
+print("D", end="")

@@ -1,0 +1,1 @@
+# go on terminal windo and the type just python for using the calculator.

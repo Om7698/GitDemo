@@ -1,0 +1,66 @@
+-- 1) Authors table
+CREATE TABLE authors (
+    author_id      INT AUTO_INCREMENT PRIMARY KEY,
+    name           VARCHAR(150) NOT NULL,
+    address        VARCHAR(255),
+    homepage_url   VARCHAR(2083)
+);
+
+-- 2) Publishers table
+CREATE TABLE publishers (
+    publisher_id   INT AUTO_INCREMENT PRIMARY KEY,
+    name           VARCHAR(150) NOT NULL,
+    address        VARCHAR(255),
+    phone          VARCHAR(20),
+    website_url    VARCHAR(2083)
+);
+
+-- 3) Books table
+CREATE TABLE books (
+    isbn           CHAR(13) PRIMARY KEY,
+    title          VARCHAR(255) NOT NULL UNIQUE,
+    year           YEAR,
+    price          DECIMAL(10,2),
+    publisher_id   INT NOT NULL,
+    CONSTRAINT fk_books_publishers
+        FOREIGN KEY (publisher_id)
+        REFERENCES publishers(publisher_id)
+        ON DELETE RESTRICT
+        ON UPDATE CASCADE
+);
+
+-- 4) Warehouses table
+CREATE TABLE warehouses (
+    warehouse_code VARCHAR(10) PRIMARY KEY,
+    address        VARCHAR(255),
+    phone          VARCHAR(20)
+);
+
+-- 5) Writes (junction table: Author ↔ Book)
+CREATE TABLE writes (
+    isbn           CHAR(13),
+    author_id      INT,
+    author_order   INT,
+    contribution_role VARCHAR(50),
+    PRIMARY KEY (isbn, author_id),
+    CONSTRAINT fk_writes_books
+        FOREIGN KEY (isbn) REFERENCES books(isbn)
+        ON DELETE CASCADE ON UPDATE CASCADE,
+    CONSTRAINT fk_writes_authors
+        FOREIGN KEY (author_id) REFERENCES authors(author_id)
+        ON DELETE CASCADE ON UPDATE CASCADE
+);
+
+-- 6) Stocks (junction table: Book ↔ Warehouse)
+CREATE TABLE stocks (
+    isbn           CHAR(13),
+    warehouse_code VARCHAR(10),
+    copies         INT NOT NULL DEFAULT 0 CHECK (copies >= 0),
+    PRIMARY KEY (isbn, warehouse_code),
+    CONSTRAINT fk_stocks_books
+        FOREIGN KEY (isbn) REFERENCES books(isbn)
+        ON DELETE CASCADE ON UPDATE CASCADE,
+    CONSTRAINT fk_stocks_warehouses
+        FOREIGN KEY (warehouse_code) REFERENCES warehouses(warehouse_code)
+        ON DELETE CASCADE ON UPDATE CASCADE
+);

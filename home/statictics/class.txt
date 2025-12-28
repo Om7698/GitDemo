@@ -1,0 +1,19 @@
+statistics ---> field of data(collecting, abalysing, organisation)
+                1. subject
+                2. Figures %field
+                3. infecatial
+Imporatnce of statistics--> where it will be it use?
+Types of statistics---->1. Descriptive(data, date like numerical summarie(x^--) and geographical(visuliation))
+                         2. Inferential(prediction or range)
+
+
+Data collection and sampleing-----> 1. Secondary(world bank, IMF,OCED)
+
+                                    2. Primary(methodds, tools)
+                                    for example:- interview and questions----> tools like forms
+                                    1.Observation:-
+                                    2.survey-> sample survey(SEP),sampleing(process), population, sample(subset), sample frame
+                                    3.Experimantaion
+
+Sampleing: Methods
+            1. Random
