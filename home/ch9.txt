@@ -1,0 +1,60 @@
+Twinkle Twinkle, Little Star
+How I wonder what you are
+Up above the world so high
+Like a diamond in the sky
+Twinkle Twinkle Little Star
+How I wonder what you are!
+Twinkle Twinkle, Little Star
+How I wonder what you are
+Up above the world so high
+Like a diamond in the sky
+Twinkle Twinkle Little Star
+How I wonder what you are!
+
+algorithm is problem 
+an algorithm is a step by step 
+input                     set of rules to  obtain the exprcted output fr
+is a grammar for any programing language 
+types brute force, greedy, divide, conquer, dynamic programming, backtracking
+
+brute forcr:
+helps to solve all the possible way to find solution. there are difference in coding for solution.
+
+Greedy: 
+its require to go need more for solution it will cut down the solution and it will find for us.
+
+Devide and conquer :
+it will devide the problem into small subproblems, then solve it independently, and then combain it.
+
+Dynamic programming algorithm
+
+
+back tracking algorithm
+you need to go for back to find a solution of releavate problem
+
+Big o Notation
+it is used to describe the upper 
+o(1), o(log n), o(n), o (n log n), o (n^2), o(2^n)  each represents the complexity
+
+bubble sort works o(n^2) space complexity o(1)
+
+linear search has a time complexity o(n) because it checks each element in the list until it finds the target
+
+types of sorting 
+1. comparison based and
+    bubble sort
+    merge sort
+    quick sort
+2 non comparison based
+    counting sort
+    radix sort
+
+
+
+
+mcq
+list, tupple, dictonary, function, and condition statement
+sortion, methods like recursive methods
+time vs space complexity all notions
+trees and graphs
+algorithms, stackp , queue, bfs, dfs, comparision, recursive method , sorting algorithm, linear search tree

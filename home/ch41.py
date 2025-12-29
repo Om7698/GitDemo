@@ -1,0 +1,10 @@
+fruit1 = input(" Enter the fruit number 1: ")
+fruit2 = input(" Enter the fruit number 2: ")
+fruit3 = input(" Enter the fruit number 3: ")
+fruit4 = input(" Enter the fruit number 4: ")
+fruit5 = input(" Enter the fruit number 5: ")
+fruit6 = input(" Enter the fruit number 6: ")
+fruit7 = input(" Enter the fruit number 7: ")
+list= [fruit1, fruit2, fruit3, fruit4, fruit5, fruit6, fruit7]
+print(len(list))
+print(list)
